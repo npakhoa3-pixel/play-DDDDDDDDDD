@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>playyy :DDDD</title>
+        <style>
+            body {
+                text-align: center;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            .row-container {
+                display: flex;
+                flex-direction: row;
+                gap: 20px;
+                align-items: center;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>playyyyyy :DDDDDDDDD</h1>
+        <div class = "row-container">
+            <button class = "yes-btn">Yes :DDDD</button>
+            <button class = "no-btn">Nah</button>
+        </div>
+        <h1 class = "reac"></h1>
+    </body>
+
+    <script>
+        const yesbtn = document.querySelector(".yes-btn");
+        const nobtn = document.querySelector(".no-btn"); 
+        const react = document.querySelector(".reac");
+
+        yesbtn.style.backgroundColor = "green";
+        nobtn.style.backgroundColor = "red";
+
+        yesbtn.addEventListener("click",function() {
+            alert("yey :DDDDDDDDDDDDDDDDDDDDDDDDDDDDDD");
+            react.textContent = ":DDDDDDDDDDDDDDDDDDDDDD";
+            nobtn.remove();
+        })
+
+        nobtn.addEventListener("mouseenter",function() {
+            nobtn.style.position = "absolute";
+            let randomx = Math.random() * window.innerHeight;
+            let randomy = Math.random() * window.innerWidth;
+            nobtn.style.left = randomx + "px";
+            nobtn.style.top = randomy + "px";
+        })
+        nobtn.addEventListener("click",function() {
+            alert("pak u bradar");
+            react.textContent = ">:(";
+        })
+    </script>
+</html>
